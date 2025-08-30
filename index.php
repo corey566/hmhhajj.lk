@@ -1,7 +1,7 @@
 
 <?php
 $page_title = "Home";
-$page_heading = "Lanka Hajj & Umrah Services";
+$page_heading = "HMH Hajj & Umrah Services";
 $page_tagline = "Your trusted Sri Lankan partner for sacred journeys since 1995";
 include 'includes/header.php';
 ?>
@@ -143,7 +143,7 @@ include 'includes/header.php';
 <div class="hero">
     <div class="hero-content">
         <h1 class="text-5xl font-bold mb-6">Begin Your Sacred Journey from Sri Lanka</h1>
-        <p class="text-xl mb-8">Experience the spiritual pilgrimage of a lifetime with Lanka's most trusted Hajj & Umrah service provider</p>
+        <p class="text-xl mb-8">Experience the spiritual pilgrimage of a lifetime with HMH - Sri Lanka's most trusted Hajj & Umrah service provider</p>
         <a href="contact.php" class="cta-button">Book Your Journey</a>
     </div>
     
@@ -180,7 +180,7 @@ include 'includes/header.php';
             <div class="package-card">
                 <div class="package-header">
                     <h3 class="package-name">Hajj Package 2024</h3>
-                    <div class="package-price">From LKR 850,000</div>
+                    
                     <div class="text-gray-600">15-20 Days from Colombo</div>
                 </div>
                 <div class="p-6">
@@ -216,7 +216,7 @@ include 'includes/header.php';
             <div class="package-card">
                 <div class="package-header">
                     <h3 class="package-name">Umrah Package</h3>
-                    <div class="package-price">From LKR 285,000</div>
+                    
                     <div class="text-gray-600">7-14 Days from Colombo</div>
                 </div>
                 <div class="p-6">
@@ -255,7 +255,7 @@ include 'includes/header.php';
 <section class="py-16 bg-gray-100">
     <div class="container mx-auto px-4">
         <div class="text-center mb-16">
-            <h2 class="text-4xl font-amiri font-bold text-green-800 mb-4">Why Choose Lanka Hajj Services</h2>
+            <h2 class="text-4xl font-amiri font-bold text-green-800 mb-4">Why Choose HMH Hajj Services</h2>
             <p class="text-lg text-gray-600 max-w-3xl mx-auto">As Sri Lanka's leading Hajj & Umrah service provider, we understand the unique needs of Sri Lankan pilgrims</p>
         </div>
         

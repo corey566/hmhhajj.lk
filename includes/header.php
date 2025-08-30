@@ -1,6 +1,6 @@
 
 <?php
-$site_name = "Lanka Hajj & Umrah Services";
+$site_name = "HMH Hajj & Umrah Services";
 $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
 ?>
 <!DOCTYPE html>
@@ -121,7 +121,10 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
 <body>
     <div class="header">
         <nav class="nav">
-            <div class="logo">Lanka <span>Hajj Services</span></div>
+            <div class="logo">
+                <img src="attached_assets/logo-removebg-preview_1756530947710.png" alt="HMH Hajj Logo" style="height: 40px; vertical-align: middle; margin-right: 10px;">
+                HMH <span>Hajj Services</span>
+            </div>
             <ul class="nav-links">
                 <li><a href="index.php">Home</a></li>
                 <li><a href="about.php">About Us</a></li>
@@ -138,7 +141,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
         </nav>
         
         <div class="header-content">
-            <h1><?php echo isset($page_heading) ? $page_heading : 'Lanka Hajj & Umrah Services'; ?></h1>
+            <h1><?php echo isset($page_heading) ? $page_heading : 'HMH Hajj & Umrah Services'; ?></h1>
             <p class="tagline"><?php echo isset($page_tagline) ? $page_tagline : 'Your trusted Sri Lankan partner for sacred journeys since 1995'; ?></p>
         </div>
     </div>

@@ -1,7 +1,7 @@
 
 <?php
 $page_title = "Contact Us";
-$page_heading = "Contact Lanka Hajj Services";
+$page_heading = "Contact HMH Hajj Services";
 $page_tagline = "Get in touch to start your sacred journey from Sri Lanka";
 
 // Handle form submission

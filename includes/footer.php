@@ -1,7 +1,7 @@
 
     <section class="py-16 bg-green-800 text-white">
         <div class="container mx-auto px-4 text-center">
-            <h2 class="text-4xl font-amiri font-bold mb-6">Ready for Your Sacred Journey from Sri Lanka?</h2>
+            <h2 class="text-4xl font-amiri font-bold mb-6">Ready for Your Sacred Journey with HMH Hajj?</h2>
             <p class="text-xl max-w-2xl mx-auto mb-8">Contact us today to book your Hajj or Umrah package from Colombo and experience the spiritual journey of a lifetime</p>
             <a href="contact.php" class="inline-block bg-yellow-500 text-green-900 px-8 py-3 rounded-full font-semibold text-lg hover:bg-yellow-400 transition">Book Now</a>
         </div>
@@ -11,8 +11,8 @@
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
                 <div>
-                    <h3 class="text-2xl font-amiri font-bold mb-6 text-yellow-400">About Lanka Hajj Services</h3>
-                    <p class="text-white text-opacity-80 mb-4">Lanka Hajj & Umrah Services has been serving the Sri Lankan Muslim community for over 25 years, providing exceptional pilgrimage services with complete peace of mind.</p>
+                    <h3 class="text-2xl font-amiri font-bold mb-6 text-yellow-400">About HMH Hajj Services</h3>
+                    <p class="text-white text-opacity-80 mb-4">HMH Hajj & Umrah Services has been serving the Sri Lankan Muslim community for over 25 years, providing exceptional pilgrimage services with complete peace of mind.</p>
                     <div class="flex space-x-4 mt-6">
                         <a href="#" class="w-10 h-10 rounded-full bg-white bg-opacity-20 flex items-center justify-center hover:bg-yellow-400 hover:text-green-900 transition">
                             <i class="fab fa-facebook-f"></i>
@@ -87,7 +87,7 @@
             </div>
             
             <div class="border-t border-white border-opacity-20 mt-12 pt-8 text-center">
-                <p class="text-white text-opacity-60">© 2024 Lanka Hajj & Umrah Services. All rights reserved. | Licensed by Tourism Development Authority of Sri Lanka</p>
+                <p class="text-white text-opacity-60">© 2024 HMH Hajj & Umrah Services. All rights reserved. | Licensed by Tourism Development Authority of Sri Lanka</p>
             </div>
         </div>
     </footer>

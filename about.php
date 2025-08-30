@@ -1,7 +1,7 @@
 
 <?php
 $page_title = "About Us";
-$page_heading = "About Lanka Hajj Services";
+$page_heading = "About HMH Hajj Services";
 $page_tagline = "Your trusted Sri Lankan partner for sacred journeys since 1995";
 include 'includes/header.php';
 ?>
@@ -107,7 +107,7 @@ include 'includes/header.php';
             <div class="md:w-1/2">
                 <h2 class="text-4xl font-amiri font-bold text-green-800 mb-6">Our Story</h2>
                 <p class="text-lg mb-6 text-gray-600">
-                    Founded in 1995, <span class="text-green-700 font-semibold">Lanka Hajj & Umrah Services</span> has established itself as a premier Hajj & Umrah travel agency, dedicated to providing pilgrims with a seamless and spiritually enriching experience. Our deep understanding of the pilgrimage rituals, combined with our commitment to excellence, has made us the trusted choice for thousands of Sri Lankan Muslims.
+                    Founded in 1995, <span class="text-green-700 font-semibold">HMH Hajj & Umrah Services</span> has established itself as a premier Hajj & Umrah travel agency, dedicated to providing pilgrims with a seamless and spiritually enriching experience. Our deep understanding of the pilgrimage rituals, combined with our commitment to excellence, has made us the trusted choice for thousands of Sri Lankan Muslims.
                 </p>
                 <p class="text-lg mb-6 text-gray-600">
                     Our team consists of experienced professionals who have performed Hajj and Umrah multiple times, bringing firsthand knowledge and expertise to every aspect of your journey. We pride ourselves on our attention to detail, personalized service, and unwavering commitment to making your pilgrimage as comfortable and meaningful as possible.
