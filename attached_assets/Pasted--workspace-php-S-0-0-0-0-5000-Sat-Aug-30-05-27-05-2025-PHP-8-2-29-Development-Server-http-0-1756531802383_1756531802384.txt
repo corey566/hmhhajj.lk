@@ -1,0 +1,34 @@
+~/workspace$ php -S 0.0.0.0:5000
+[Sat Aug 30 05:27:05 2025] PHP 8.2.29 Development Server (http://0.0.0.0:5000) started
+[Sat Aug 30 05:27:05 2025] 172.31.102.98:36664 Accepted
+[Sat Aug 30 05:27:05 2025] 172.31.102.98:36664 [200]: GET /
+[Sat Aug 30 05:27:05 2025] 172.31.102.98:36664 Closing
+[Sat Aug 30 05:27:05 2025] 172.31.102.98:36678 Accepted
+[Sat Aug 30 05:27:05 2025] 172.31.102.98:36678 [200]: GET /assets/css/animations.css
+[Sat Aug 30 05:27:05 2025] 172.31.102.98:36678 Closing
+[Sat Aug 30 05:27:06 2025] 172.31.102.98:36684 Accepted
+[Sat Aug 30 05:27:06 2025] 172.31.102.98:36684 [200]: GET /attached_assets/logo-removebg-preview_1756530947710.png
+[Sat Aug 30 05:27:06 2025] 172.31.102.98:36684 Closing
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:36692 Accepted
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:36692 [200]: GET /index.php
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:36692 Closing
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:36698 Accepted
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:36698 [200]: GET /assets/css/animations.css
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:36698 Closing
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:44826 Accepted
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:44826 [200]: GET /attached_assets/logo-removebg-preview_1756530947710.png
+[Sat Aug 30 05:27:07 2025] 172.31.102.98:44826 Closing
+Terminated
+~/workspace$ php -S 0.0.0.0:5000
+[Sat Aug 30 05:29:30 2025] Failed to listen on 0.0.0.0:5000 (reason: Address already in use)
+~/workspace$ php -S 0.0.0.0:5000
+[Sat Aug 30 05:29:48 2025] PHP 8.2.29 Development Server (http://0.0.0.0:5000) started
+[Sat Aug 30 05:29:48 2025] 172.31.102.98:59128 Accepted
+[Sat Aug 30 05:29:48 2025] 172.31.102.98:59128 [200]: GET /
+[Sat Aug 30 05:29:48 2025] 172.31.102.98:59128 Closing
+[Sat Aug 30 05:29:49 2025] 172.31.102.98:59142 Accepted
+[Sat Aug 30 05:29:49 2025] 172.31.102.98:59142 [200]: GET /assets/css/animations.css
+[Sat Aug 30 05:29:49 2025] 172.31.102.98:59142 Closing
+[Sat Aug 30 05:29:49 2025] 172.31.102.98:59156 Accepted
+[Sat Aug 30 05:29:49 2025] 172.31.102.98:59156 [200]: GET /attached_assets/logo-removebg-preview_1756530947710.png
+[Sat Aug 30 05:29:49 2025] 172.31.102.98:59156 Closing
