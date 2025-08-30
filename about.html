@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - HMH Hajj Travels & Tours</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            background-color: #f8f8f8;
+        }
+        .header {
+            background: linear-gradient(135deg, #006400, #004d00);
+            color: white;
+            padding: 100px 0 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="rgba(212, 175, 55, 0.1)" d="M50,0 L61,35 L100,35 L69,57 L80,100 L50,75 L20,100 L31,57 L0,35 L39,35 Z"/></svg>');
+            background-repeat: repeat;
+            opacity: 0.2;
+        }
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+        h1 {
+            font-family: 'Amiri', serif;
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .tagline {
+            font-size: 24px;
+            color: #D4AF37;
+            margin-bottom: 30px;
+        }
+        .nav {
+            position: absolute;
+            top: 20px;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 50px;
+            z-index: 3;
+        }
+        .logo {
+            font-family: 'Amiri', serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: #fff;
+        }
+        .logo span {
+            color: #D4AF37;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        .nav-links li {
+            margin-left: 30px;
+        }
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover {
+            color: #D4AF37;
+        }
+        .section {
+            padding: 80px 0;
+        }
+        .section-title {
+            font-family: 'Amiri', serif;
+            font-size: 42px;
+            color: #006400;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: #D4AF37;
+        }
+        .stat-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        .stat-number {
+            font-family: 'Amiri', serif;
+            font-size: 48px;
+            font-weight: 700;
+            color: #D4AF37;
+            margin-bottom: 10px;
+        }
+        .stat-label {
+            font-size: 18px;
+            color: #555;
+        }
+        .value-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        .value-icon {
+            font-size: 40px;
+            color: #D4AF37;
+            margin-bottom: 20px;
+        }
+        .value-title {
+            font-size: 22px;
+            font-weight: 600;
+            color: #006400;
+            margin-bottom: 15px;
+        }
+        .team-member {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        .member-image {
+            height: 250px;
+            background-color: #eee;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .member-image i {
+            font-size: 80px;
+            color: #D4AF37;
+        }
+        .member-info {
+            padding: 20px;
+            text-align: center;
+        }
+        .member-name {
+            font-size: 22px;
+            font-weight: 600;
+            color: #006400;
+            margin-bottom: 5px;
+        }
+        .member-position {
+            font-size: 16px;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        .member-bio {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.5;
+        }
+        .islamic-pattern {
+            height: 60px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="rgba(212, 175, 55, 0.2)" d="M50,0 L61,35 L100,35 L69,57 L80,100 L50,75 L20,100 L31,57 L0,35 L39,35 Z"/></svg>');
+            background-repeat: repeat-x;
+        }
+        .contact-bar {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 15px 0;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+        .contact-item i {
+            color: #D4AF37;
+            margin-right: 10px;
+            width: 20px;
+        }
+        .mobile-menu {
+            display: none;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 4;
+            color: #fff;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .mobile-menu {
+                display: block;
+            }
+            h1 {
+                font-size: 42px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <nav class="nav">
+            <div class="logo">HMH <span>Hajj Travels</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="hajj-packages.html">Hajj Packages</a></li>
+                <li><a href="umrah-packages.html">Umrah Packages</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+        
+        <div class="header-content">
+            <h1>About HMH Hajj Travels & Tours</h1>
+            <p class="tagline">Your trusted partner for sacred journeys since 1998</p>
+        </div>
+    </div>
+
+    <section class="section bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="text-lg mb-6 text-gray-600">
+                        Founded in 1998, <span class="text-green-700 font-semibold">HMH Hajj Travels & Tours</span> has established itself as a premier Hajj & Umrah travel agency, dedicated to providing pilgrims with a seamless and spiritually enriching experience. Our deep understanding of the pilgrimage rituals, combined with our commitment to excellence, has made us the trusted choice for thousands of Muslims worldwide.
+                    </p>
+                    <p class="text-lg mb-6 text-gray-600">
+                        Our team consists of experienced professionals who have performed Hajj and Umrah multiple times, bringing firsthand knowledge and expertise to every aspect of your journey. We pride ourselves on our attention to detail, personalized service, and unwavering commitment to making your pilgrimage as comfortable and meaningful as possible.
+                    </p>
+                    <div class="bg-green-50 p-6 rounded-lg border-l-4 border-green-700">
+                        <p class="text-green-800 italic">
+                            "Our mission is to facilitate your sacred journey with excellence, integrity, and devotion, allowing you to focus completely on your spiritual experience."
+                        </p>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://sfile.chatglm.cn/images-ppt/013e3b600d91.jpg" alt="Pilgrims at Kaaba" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title mb-12 text-center">Our Achievements</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="stat-card">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label">Years of Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50,000+</div>
+                    <div class="stat-label">Pilgrims Served</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Customer Satisfaction</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Expert Guides</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title mb-12 text-center">Our Core Values</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="value-card">
+                    <i class="fas fa-hands-helping value-icon"></i>
+                    <h3 class="value-title">Spiritual Focus</h3>
+                    <p class="text-gray-600">We prioritize the spiritual aspects of your pilgrimage, ensuring you can focus on worship and reflection.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-certificate value-icon"></i>
+                    <h3 class="value-title">Integrity</h3>
+                    <p class="text-gray-600">We operate with complete transparency and honesty in all our dealings and communications.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-award value-icon"></i>
+                    <h3 class="value-title">Excellence</h3>
+                    <p class="text-gray-600">We strive for excellence in every detail, from accommodations to transportation and guidance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="section-title mb-12 text-center">Our Leadership Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Ahmed Hassan</h3>
+                        <p class="member-position">Founder & CEO</p>
+                        <p class="member-bio">With over 25 years of experience in organizing pilgrimages, Ahmed leads our team with wisdom and dedication.</p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Fatima Al-Saud</h3>
+                        <p class="member-position">Head of Operations</p>
+                        <p class="member-bio">Fatima ensures every detail of your journey is perfectly arranged, drawing on her extensive experience in Saudi Arabia.</p>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <div class="member-image">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Yusuf Rahman</h3>
+                        <p class="member-position">Lead Spiritual Guide</p>
+                        <p class="member-bio">Yusuf is a renowned scholar who has performed Hajj 15 times and provides invaluable guidance to our pilgrims.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-bar">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>No. 01, Mal 8th Street, Sammanthurai</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>0773817697 | 0672260527</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hmhhajj@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <span>www.hmhhajj.lk</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Sat - Thu: 08.00 - 21.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="islamic-pattern"></div>
+
+    <script>
+        // Simple mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            if (navLinks.style.display === 'flex') {
+                navLinks.style.display = 'none';
+            } else {
+                navLinks.style.display = 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '70px';
+                navLinks.style.right = '20px';
+                navLinks.style.backgroundColor = 'rgba(0, 0, 0, 0.8)';
+                navLinks.style.padding = '20px';
+                navLinks.style.borderRadius = '10px';
+                navLinks.style.width = '200px';
+            }
+        });
+    </script>
+</body>
+</html>

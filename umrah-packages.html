@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umrah Packages - HMH Hajj Travels & Tours</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            background-color: #f8f8f8;
+        }
+        .header {
+            background: linear-gradient(135deg, #006400, #004d00);
+            color: white;
+            padding: 100px 0 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="rgba(212, 175, 55, 0.1)" d="M50,0 L61,35 L100,35 L69,57 L80,100 L50,75 L20,100 L31,57 L0,35 L39,35 Z"/></svg>');
+            background-repeat: repeat;
+            opacity: 0.2;
+        }
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+        h1 {
+            font-family: 'Amiri', serif;
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        .tagline {
+            font-size: 24px;
+            color: #D4AF37;
+            margin-bottom: 30px;
+        }
+        .nav {
+            position: absolute;
+            top: 20px;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 50px;
+            z-index: 3;
+        }
+        .logo {
+            font-family: 'Amiri', serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: #fff;
+        }
+        .logo span {
+            color: #D4AF37;
+        }
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        .nav-links li {
+            margin-left: 30px;
+        }
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover {
+            color: #D4AF37;
+        }
+        .package-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .package-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        .package-header {
+            padding: 25px;
+            text-align: center;
+            position: relative;
+        }
+        .economy .package-header {
+            background-color: #f0f8f0;
+            border-bottom: 3px solid #006400;
+        }
+        .deluxe .package-header {
+            background-color: #e8f5e9;
+            border-bottom: 3px solid #006400;
+        }
+        .vip .package-header {
+            background: linear-gradient(135deg, #f9f4e6, #f5ebd1);
+            border-bottom: 3px solid #D4AF37;
+        }
+        .package-name {
+            font-family: 'Amiri', serif;
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .economy .package-name {
+            color: #006400;
+        }
+        .deluxe .package-name {
+            color: #006400;
+        }
+        .vip .package-name {
+            color: #D4AF37;
+        }
+        .package-price {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .economy .package-price {
+            color: #333;
+        }
+        .deluxe .package-price {
+            color: #333;
+        }
+        .vip .package-price {
+            color: #D4AF37;
+        }
+        .package-duration {
+            font-size: 16px;
+            color: #666;
+        }
+        .package-features {
+            padding: 25px;
+            flex-grow: 1;
+        }
+        .feature-list {
+            list-style: none;
+        }
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #555;
+        }
+        .feature-icon {
+            color: #006400;
+            margin-right: 10px;
+            flex-shrink: 0;
+            font-size: 18px;
+        }
+        .vip .feature-icon {
+            color: #D4AF37;
+        }
+        .package-footer {
+            padding: 20px;
+            text-align: center;
+            background-color: #f9f9f9;
+        }
+        .book-button {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+        .economy .book-button {
+            background-color: #006400;
+            color: white;
+        }
+        .economy .book-button:hover {
+            background-color: #004d00;
+        }
+        .deluxe .book-button {
+            background-color: #006400;
+            color: white;
+        }
+        .deluxe .book-button:hover {
+            background-color: #004d00;
+        }
+        .vip .book-button {
+            background-color: #D4AF37;
+            color: white;
+        }
+        .vip .book-button:hover {
+            background-color: #b8941f;
+        }
+        .vip-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background-color: #D4AF37;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .package-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        .package-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .package-card:hover .package-image img {
+            transform: scale(1.05);
+        }
+        .offer-card {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        .offer-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+        .offer-header {
+            background-color: #006400;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+        .offer-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .offer-period {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        .offer-content {
+            padding: 20px;
+        }
+        .offer-description {
+            font-size: 16px;
+            line-height: 1.5;
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .offer-highlight {
+            font-size: 18px;
+            font-weight: 600;
+            color: #D4AF37;
+            margin-bottom: 15px;
+        }
+        .offer-button {
+            display: inline-block;
+            background-color: #D4AF37;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+        .offer-button:hover {
+            background-color: #b8941f;
+        }
+        .info-section {
+            background-color: #f9f9f9;
+            padding: 60px 0;
+        }
+        .info-text h2 {
+            font-family: 'Amiri', serif;
+            font-size: 36px;
+            color: #006400;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        .info-text h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: #D4AF37;
+        }
+        .islamic-pattern {
+            height: 60px;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="rgba(212, 175, 55, 0.2)" d="M50,0 L61,35 L100,35 L69,57 L80,100 L50,75 L20,100 L31,57 L0,35 L39,35 Z"/></svg>');
+            background-repeat: repeat-x;
+        }
+        .contact-bar {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 15px 0;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+        .contact-item i {
+            color: #D4AF37;
+            margin-right: 10px;
+            width: 20px;
+        }
+        .mobile-menu {
+            display: none;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 4;
+            color: #fff;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .mobile-menu {
+                display: block;
+            }
+            h1 {
+                font-size: 42px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <nav class="nav">
+            <div class="logo">HMH <span>Hajj Travels</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="hajj-packages.html">Hajj Packages</a></li>
+                <li><a href="umrah-packages.html">Umrah Packages</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+        
+        <div class="header-content">
+            <h1>Umrah Packages</h1>
+            <p class="tagline">Embark on a spiritual journey with our tailored Umrah packages</p>
+        </div>
+    </div>
+
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <p class="text-lg text-gray-600">Our Umrah packages are designed to provide a spiritually enriching experience with comfort and convenience. We offer flexible options to suit various budgets and preferences, ensuring your journey is memorable and fulfilling.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Economy Package -->
+                <div class="package-card economy">
+                    <div class="package-image">
+                        <img src="https://sfile.chatglm.cn/images-ppt/54269f30fdee.jpg" alt="Economy Umrah Package">
+                    </div>
+                    <div class="package-header">
+                        <h2 class="package-name">Economy</h2>
+                        <div class="package-price">$899</div>
+                        <div class="package-duration">7-10 Days</div>
+                    </div>
+                    <div class="package-features">
+                        <ul class="feature-list">
+                            <li class="feature-item">
+                                <i class="fas fa-plane feature-icon"></i>
+                                <span>Economy class flights</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-hotel feature-icon"></i>
+                                <span>Standard accommodations (3 star)</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-coffee feature-icon"></i>
+                                <span>Daily breakfast</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-bus feature-icon"></i>
+                                <span>Shared airport transfers</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-user feature-icon"></i>
+                                <span>Basic guidance</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-book feature-icon"></i>
+                                <span>Umrah guide booklet</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="contact.html" class="book-button">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Deluxe Package -->
+                <div class="package-card deluxe">
+                    <div class="package-image">
+                        <img src="https://sfile.chatglm.cn/images-ppt/f654b5242fc9.png" alt="Deluxe Umrah Package">
+                    </div>
+                    <div class="package-header">
+                        <h2 class="package-name">Deluxe</h2>
+                        <div class="package-price">$1,499</div>
+                        <div class="package-duration">10-14 Days</div>
+                    </div>
+                    <div class="package-features">
+                        <ul class="feature-list">
+                            <li class="feature-item">
+                                <i class="fas fa-plane feature-icon"></i>
+                                <span>Premium economy flights</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-hotel feature-icon"></i>
+                                <span>Comfortable accommodations (4 star)</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-utensils feature-icon"></i>
+                                <span>Half-board meals</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-bus feature-icon"></i>
+                                <span>Private transfers</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-user feature-icon"></i>
+                                <span>Expert guidance</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-route feature-icon"></i>
+                                <span>Ziyarat tours in Makkah & Madinah</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-book feature-icon"></i>
+                                <span>Comprehensive Umrah guide</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="contact.html" class="book-button">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- VIP Package -->
+                <div class="package-card vip">
+                    <div class="package-image">
+                        <img src="https://sfile.chatglm.cn/images-ppt/c9be2998ee63.jpg" alt="VIP Umrah Package">
+                    </div>
+                    <div class="package-header">
+                        <div class="vip-badge">Most Popular</div>
+                        <h2 class="package-name">VIP</h2>
+                        <div class="package-price">$2,499</div>
+                        <div class="package-duration">14-21 Days</div>
+                    </div>
+                    <div class="package-features">
+                        <ul class="feature-list">
+                            <li class="feature-item">
+                                <i class="fas fa-plane feature-icon"></i>
+                                <span>Business class flights</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-hotel feature-icon"></i>
+                                <span>Luxury accommodations (5 star) near Haram</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-utensils feature-icon"></i>
+                                <span>Full-board meals</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-bus feature-icon"></i>
+                                <span>Private luxury transportation</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-user feature-icon"></i>
+                                <span>Personal scholar guide</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-route feature-icon"></i>
+                                <span>Exclusive Ziyarat tours</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-concierge-bell feature-icon"></i>
+                                <span>Concierge services</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-book feature-icon"></i>
+                                <span>Exclusive Umrah seminars</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="package-footer">
+                        <a href="contact.html" class="book-button">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-amiri font-bold text-green-800 mb-4">Seasonal Umrah Offers</h2>
+                <p class="text-lg text-gray-600">Take advantage of our special packages during Ramadan and other blessed months</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="offer-card">
+                    <div class="offer-header">
+                        <h3 class="offer-title">Ramadan Special</h3>
+                        <p class="offer-period">Available during Ramadan</p>
+                    </div>
+                    <div class="offer-content">
+                        <p class="offer-description">Experience the blessed month of Ramadan in the holy cities with our specially curated package.</p>
+                        <p class="offer-highlight">15% off regular prices</p>
+                        <a href="contact.html" class="offer-button">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-header">
+                        <h3 class="offer-title">Winter Umrah</h3>
+                        <p class="offer-period">November - February</p>
+                    </div>
+                    <div class="offer-content">
+                        <p class="offer-description">Enjoy pleasant weather and smaller crowds during the winter months with our special package.</p>
+                        <p class="offer-highlight">Free Ziyarat tours included</p>
+                        <a href="contact.html" class="offer-button">Learn More</a>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-header">
+                        <h3 class="offer-title">Family Package</h3>
+                        <p class="offer-period">Year-round</p>
+                    </div>
+                    <div class="offer-content">
+                        <p class="offer-description">Special rates for families with children, including family-friendly accommodations and activities.</p>
+                        <p class="offer-highlight">Children under 12 stay free</p>
+                        <a href="contact.html" class="offer-button">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2">
+                    <div class="info-text">
+                        <h2>What's Included in All Packages</h2>
+                        <p class="text-lg mb-6 text-gray-600">All our Umrah packages include essential services to ensure a smooth and spiritually enriching pilgrimage experience.</p>
+                        <ul class="feature-list">
+                            <li class="feature-item">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <span>Umrah visa processing assistance</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <span>Access to Haram in Makkah and Prophet's Mosque in Madinah</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <span>Pre-departure orientation sessions</span>
+                            </li>
+                            <li class="feature-item">
+                                <i class="fas fa-check-circle feature-icon"></i>
+                                <span>24/7 customer support during pilgrimage</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://sfile.chatglm.cn/images-ppt/23004d172e68.jpeg" alt="Umrah Transportation" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-bar">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>No. 01, Mal 8th Street, Sammanthurai</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>0773817697 | 0672260527</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hmhhajj@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-globe"></i>
+                        <span>www.hmhhajj.lk</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Sat - Thu: 08.00 - 21.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="islamic-pattern"></div>
+
+    <script>
+        // Simple mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const navLinks = document.querySelector('.nav-links');
+            if (navLinks.style.display === 'flex') {
+                navLinks.style.display = 'none';
+            } else {
+                navLinks.style.display = 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '70px';
+                navLinks.style.right = '20px';
+                navLinks.style.backgroundColor = 'rgba(0, 0, 0, 0.8)';
+                navLinks.style.padding = '20px';
+                navLinks.style.borderRadius = '10px';
+                navLinks.style.width = '200px';
+            }
+        });
+    </script>
+</body>
+</html>
