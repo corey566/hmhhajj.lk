@@ -1,4 +1,3 @@
-
 <?php
 $page_title = "About Us";
 $page_heading = "About HMH Hajj Services";
@@ -7,6 +6,7 @@ include 'includes/header.php';
 ?>
 
 <style>
+    /* Existing styles */
     .stat-card {
         background-color: white;
         border-radius: 10px;
@@ -99,7 +99,91 @@ include 'includes/header.php';
         color: #555;
         line-height: 1.5;
     }
+
+    /* Animation Styles */
+    .animated-card {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .animated-card.scroll-fade-in {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* Loading Animation */
+    .loading-animation {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 64, 0, 0.9); /* Dark green overlay */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        animation: fadeIn 1s forwards;
+    }
+
+    .plane {
+        width: 150px;
+        height: 80px;
+        position: absolute;
+        background: url('path/to/your/plane-image.png') no-repeat center center; /* Replace with your actual plane image */
+        background-size: contain;
+        animation: fly 10s linear infinite, lift 2s ease-in-out infinite alternate;
+    }
+
+    .city {
+        position: absolute;
+        bottom: 50px;
+        width: 100%;
+        height: 100px;
+        background: url('path/to/your/cityscape-arab.png') repeat-x center bottom; /* Replace with your cityscape image */
+        background-size: contain;
+        animation: scrollCities 15s linear infinite;
+    }
+
+    @keyframes fly {
+        0% {
+            transform: translate(-1000px, -200px) scale(0.5);
+            opacity: 0;
+        }
+        50% {
+            transform: translate(0px, 0px) scale(1);
+            opacity: 1;
+        }
+        100% {
+            transform: translate(1000px, 200px) scale(0.5);
+            opacity: 0;
+        }
+    }
+
+    @keyframes lift {
+        from {
+            transform: translateY(0);
+        }
+        to {
+            transform: translateY(-20px);
+        }
+    }
+
+    @keyframes scrollCities {
+        from {
+            background-position: 0 0;
+        }
+        to {
+            background-position: 500px 0; /* Adjust based on your cityscape image width */
+        }
+    }
 </style>
+
+<!-- Loading Animation Container -->
+<div id="loading-animation-container" class="loading-animation">
+    <div class="plane" style="left: 20%; top: 30%;"></div>
+    <div class="city"></div>
+</div>
 
 <section class="py-16 bg-white">
     <div class="container mx-auto px-4">
@@ -137,12 +221,12 @@ include 'includes/header.php';
                 <div class="stat-number">50,000+</div>
                 <div class="stat-label">Pilgrims Served</div>
             </div>
-            <div class="stat-card">
-                <div class="stat-number">99%</div>
+            <div class="stat-card animated-card scroll-fade-in" style="animation-delay: 0.2s;">
+                <div class="stat-number counter" data-target="98">0</div>
                 <div class="stat-label">Customer Satisfaction</div>
             </div>
-            <div class="stat-card">
-                <div class="stat-number">30+</div>
+            <div class="stat-card animated-card scroll-fade-in" style="animation-delay: 0.3s;">
+                <div class="stat-number counter" data-target="4.9">0</div>
                 <div class="stat-label">Expert Guides</div>
             </div>
         </div>
@@ -209,5 +293,68 @@ include 'includes/header.php';
         </div>
     </div>
 </section>
+
+<script>
+    // Function to animate numbers
+    function animateCounters() {
+        const counters = document.querySelectorAll('.counter');
+        counters.forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            const count = +counter.innerText;
+            const increment = target > count ? 10 : -10;
+            const speed = Math.abs(target) / 200; // Adjust speed as needed
+
+            const updateCount = () => {
+                if ((increment > 0 && count < target) || (increment < 0 && count > target)) {
+                    count += increment;
+                    counter.innerText = count;
+                    setTimeout(updateCount, speed);
+                } else {
+                    counter.innerText = target; // Ensure final value is exact
+                }
+            };
+            updateCount();
+        });
+    }
+
+    // Function to handle scroll animations
+    function handleScrollAnimations() {
+        const animatedCards = document.querySelectorAll('.animated-card');
+        animatedCards.forEach(card => {
+            const rect = card.getBoundingClientRect();
+            if (rect.top < window.innerHeight && rect.bottom >= 0) {
+                card.classList.add('scroll-fade-in');
+            }
+        });
+    }
+
+    // Show loading animation initially
+    document.addEventListener('DOMContentLoaded', () => {
+        // Simulate page loading, then hide the animation
+        setTimeout(() => {
+            const loadingAnimationContainer = document.getElementById('loading-animation-container');
+            if (loadingAnimationContainer) {
+                loadingAnimationContainer.style.display = 'none';
+            }
+        }, 2000); // Adjust this duration to match your loading needs
+
+        // Start animations when content is loaded
+        animateCounters();
+        handleScrollAnimations();
+    });
+
+    // Handle scroll events for animations
+    window.addEventListener('scroll', handleScrollAnimations);
+
+    // Add smooth scrolling for anchor links if any
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
 
 <?php include 'includes/footer.php'; ?>

@@ -12,6 +12,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
     <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
     <style>
         * {
             margin: 0;
@@ -90,10 +91,25 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             text-decoration: none;
             font-weight: 500;
             font-size: 16px;
-            transition: color 0.3s ease;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #D4AF37;
+            transition: width 0.3s ease;
         }
         .nav-links a:hover {
             color: #D4AF37;
+        }
+        .nav-links a:hover::after {
+            width: 100%;
         }
         .mobile-menu {
             display: none;
@@ -119,6 +135,21 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
     </style>
 </head>
 <body>
+    <!-- Loading Animation -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-content">
+            <div class="plane-animation">
+                <div class="city-skyline">
+                    <div class="city-buildings"></div>
+                </div>
+                <div class="flying-plane">
+                    <i class="fas fa-plane"></i>
+                </div>
+            </div>
+            <div class="loading-text">HMH Hajj Services</div>
+            <div class="loading-subtext">Preparing your sacred journey...</div>
+        </div>
+    </div>
     <div class="header">
         <nav class="nav">
             <div class="logo">

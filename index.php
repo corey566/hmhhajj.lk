@@ -48,11 +48,28 @@ include 'includes/header.php';
         transition: all 0.3s ease;
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
         margin-top: 30px;
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+    }
+    .cta-button::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+        transition: left 0.5s ease;
+        z-index: -1;
+    }
+    .cta-button:hover::before {
+        left: 100%;
     }
     .cta-button:hover {
         background-color: #b8941f;
-        transform: translateY(-3px);
-        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        transform: translateY(-3px) scale(1.05);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
     }
     .features {
         position: absolute;
@@ -81,12 +98,27 @@ include 'includes/header.php';
         border-radius: 12px;
         overflow: hidden;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-        transition: all 0.3s ease;
+        transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
         height: 100%;
+        position: relative;
+    }
+    .package-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+        transition: left 0.6s ease;
+        z-index: 1;
+    }
+    .package-card:hover::before {
+        left: 100%;
     }
     .package-card:hover {
-        transform: translateY(-10px);
-        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
     }
     .package-header {
         padding: 25px;
@@ -144,7 +176,7 @@ include 'includes/header.php';
     <div class="hero-content">
         <h1 class="text-5xl font-bold mb-6">Begin Your Sacred Journey from Sri Lanka</h1>
         <p class="text-xl mb-8">Experience the spiritual pilgrimage of a lifetime with HMH - Sri Lanka's most trusted Hajj & Umrah service provider</p>
-        <a href="contact.php" class="cta-button">Book Your Journey</a>
+        <a href="contact.php" class="cta-button animated-button pulse">Book Your Journey</a>
     </div>
     
     <div class="features">
@@ -177,7 +209,7 @@ include 'includes/header.php';
         
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
             <!-- Hajj Package -->
-            <div class="package-card">
+            <div class="package-card animated-card scroll-slide-left">
                 <div class="package-header">
                     <h3 class="package-name">Hajj Package 2024</h3>
                     
@@ -213,7 +245,7 @@ include 'includes/header.php';
             </div>
             
             <!-- Umrah Package -->
-            <div class="package-card">
+            <div class="package-card animated-card scroll-slide-right">
                 <div class="package-header">
                     <h3 class="package-name">Umrah Package</h3>
                     
@@ -260,20 +292,20 @@ include 'includes/header.php';
         </div>
         
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div class="benefit-card">
-                <i class="fas fa-award benefit-icon"></i>
+            <div class="benefit-card animated-card scroll-fade-in floating">
+                <i class="fas fa-award benefit-icon pulse"></i>
                 <h3 class="text-xl font-bold text-green-800 mb-4">25+ Years Serving Sri Lanka</h3>
                 <p class="text-gray-600">Trusted by thousands of Sri Lankan families across Colombo, Kandy, Galle, and all provinces with unmatched experience in pilgrimage services.</p>
             </div>
             
-            <div class="benefit-card">
-                <i class="fas fa-language benefit-icon"></i>
+            <div class="benefit-card animated-card scroll-fade-in floating" style="animation-delay: 0.2s;">
+                <i class="fas fa-language benefit-icon pulse"></i>
                 <h3 class="text-xl font-bold text-green-800 mb-4">Local Language Support</h3>
                 <p class="text-gray-600">Complete support in Sinhala, Tamil, and English with guides who understand Sri Lankan culture and dietary preferences.</p>
             </div>
             
-            <div class="benefit-card">
-                <i class="fas fa-certificate benefit-icon"></i>
+            <div class="benefit-card animated-card scroll-fade-in floating" style="animation-delay: 0.4s;">
+                <i class="fas fa-certificate benefit-icon pulse"></i>
                 <h3 class="text-xl font-bold text-green-800 mb-4">Government Licensed</h3>
                 <p class="text-gray-600">Fully licensed by the Tourism Development Authority of Sri Lanka and registered with the Ministry of Religious Affairs.</p>
             </div>
