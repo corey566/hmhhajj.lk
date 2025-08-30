@@ -1,0 +1,4 @@
+modules = ["typescript-language-server"]
+
+[nix]
+channel = "stable-25_05"
