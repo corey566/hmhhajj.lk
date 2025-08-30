@@ -24,14 +24,137 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             color: #333;
             background-color: #f8f8f8;
         }
-        .header {
-            background: linear-gradient(135deg, #006400, #004d00);
-            color: white;
-            padding: 100px 0 50px;
-            text-align: center;
+        
+        /* Navigation Styles */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(0, 100, 0, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 15px 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .nav.scrolled {
+            background: rgba(0, 100, 0, 0.98);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 30px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-family: 'Amiri', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: #fff;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo img {
+            height: 45px;
+            width: auto;
+            margin-right: 12px;
+            filter: brightness(1.1);
+        }
+        
+        .logo span {
+            color: #D4AF37;
+            margin-left: 5px;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            align-items: center;
+        }
+        
+        .nav-links li {
+            margin: 0 20px;
+        }
+        
+        .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            padding: 8px 16px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
             position: relative;
             overflow: hidden;
         }
+        
+        .nav-links a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .nav-links a:hover::before {
+            left: 100%;
+        }
+        
+        .nav-links a:hover {
+            color: #D4AF37;
+            background: rgba(212, 175, 55, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .mobile-menu {
+            display: none;
+            color: #fff;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 8px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-menu:hover {
+            background: rgba(212, 175, 55, 0.2);
+        }
+        
+        /* Header Content Styles */
+        .header {
+            background: linear-gradient(135deg, rgba(0, 100, 0, 0.9), rgba(0, 77, 0, 0.9)), 
+                        url('https://sfile.chatglm.cn/images-ppt/10f5367ad7e3.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 120px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
         .header::before {
             content: '';
             position: absolute;
@@ -39,97 +162,124 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             left: 0;
             width: 100%;
             height: 100%;
-            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="rgba(212, 175, 55, 0.1)" d="M50,0 L61,35 L100,35 L69,57 L80,100 L50,75 L20,100 L31,57 L0,35 L39,35 Z"/></svg>');
-            background-repeat: repeat;
-            opacity: 0.2;
+            background: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+            pointer-events: none;
         }
+        
         .header-content {
             position: relative;
-            z-index: 1;
+            z-index: 2;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 30px;
         }
-        h1 {
+        
+        .header-content h1 {
             font-family: 'Amiri', serif;
-            font-size: 56px;
+            font-size: clamp(2.5rem, 5vw, 4rem);
             font-weight: 700;
-            margin-bottom: 20px;
+            margin-bottom: 25px;
             color: #fff;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+            animation: fadeInUp 1s ease-out;
         }
+        
         .tagline {
-            font-size: 24px;
+            font-size: clamp(1.1rem, 2.5vw, 1.5rem);
             color: #D4AF37;
-            margin-bottom: 30px;
+            margin-bottom: 35px;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+            font-weight: 400;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.4;
+            animation: fadeInUp 1s ease-out 0.3s both;
         }
-        .nav {
-            position: absolute;
-            top: 20px;
-            left: 0;
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 50px;
-            z-index: 3;
+        
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
-        .logo {
-            font-family: 'Amiri', serif;
-            font-size: 32px;
-            font-weight: 700;
-            color: #fff;
-        }
-        .logo span {
-            color: #D4AF37;
-        }
-        .nav-links {
-            display: flex;
-            list-style: none;
-        }
-        .nav-links li {
-            margin-left: 30px;
-        }
-        .nav-links a {
-            color: #fff;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 16px;
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-        .nav-links a::after {
-            content: '';
-            position: absolute;
-            bottom: -2px;
-            left: 0;
-            width: 0;
-            height: 2px;
-            background-color: #D4AF37;
-            transition: width 0.3s ease;
-        }
-        .nav-links a:hover {
-            color: #D4AF37;
-        }
-        .nav-links a:hover::after {
-            width: 100%;
-        }
-        .mobile-menu {
-            display: none;
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            z-index: 4;
-            color: #fff;
-            font-size: 24px;
-            cursor: pointer;
-        }
+        
+        /* Responsive Design */
         @media (max-width: 768px) {
+            .nav-container {
+                padding: 0 20px;
+            }
+            
             .nav-links {
                 display: none;
             }
+            
             .mobile-menu {
                 display: block;
             }
-            h1 {
-                font-size: 42px;
+            
+            .logo {
+                font-size: 24px;
+            }
+            
+            .logo img {
+                height: 35px;
+            }
+            
+            .header {
+                padding: 100px 0 60px;
+                background-attachment: scroll;
+            }
+            
+            .header-content {
+                padding: 0 20px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .nav-container {
+                padding: 0 15px;
+            }
+            
+            .logo {
+                font-size: 20px;
+            }
+            
+            .logo img {
+                height: 30px;
+                margin-right: 8px;
+            }
+            
+            .header-content {
+                padding: 0 15px;
+            }
+        }
+        
+        /* Scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #D4AF37;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-5px);
             }
         }
     </style>
@@ -150,12 +300,13 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             <div class="loading-subtext">Preparing your sacred journey...</div>
         </div>
     </div>
-    <div class="header">
-        <nav class="nav">
-            <div class="logo">
-                <img src="attached_assets/logo-removebg-preview_1756530947710.png" alt="HMH Hajj Logo" style="height: 40px; vertical-align: middle; margin-right: 10px;">
-                HMH <span>Hajj Services</span>
-            </div>
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="nav-container">
+            <a href="index.php" class="logo">
+                <img src="attached_assets/logo-removebg-preview_1756530947710.png" alt="HMH Hajj Logo">
+                HMH<span>Hajj Services</span>
+            </a>
             <ul class="nav-links">
                 <li><a href="index.php">Home</a></li>
                 <li><a href="about.php">About Us</a></li>
@@ -169,10 +320,16 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             <div class="mobile-menu">
                 <i class="fas fa-bars"></i>
             </div>
-        </nav>
-        
+        </div>
+    </nav>
+    
+    <!-- Header Content -->
+    <div class="header">
         <div class="header-content">
             <h1><?php echo isset($page_heading) ? $page_heading : 'HMH Hajj & Umrah Services'; ?></h1>
             <p class="tagline"><?php echo isset($page_tagline) ? $page_tagline : 'Your trusted Sri Lankan partner for sacred journeys since 1995'; ?></p>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
         </div>
     </div>
