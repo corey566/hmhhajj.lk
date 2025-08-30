@@ -24,26 +24,19 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             background-color: #f8f8f8;
         }
 
-        /* Navigation Styles */
-        .nav {
+        /* Top Header Bar */
+        .top-header {
+            background: #fff;
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
             position: fixed;
             top: 0;
             left: 0;
             width: 100%;
-            background: rgba(0, 100, 0, 0.95);
-            backdrop-filter: blur(10px);
-            padding: 15px 0;
-            z-index: 1000;
-            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
-            transition: all 0.3s ease;
+            z-index: 1001;
         }
 
-        .nav.scrolled {
-            background: rgba(0, 100, 0, 0.98);
-            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
-        }
-
-        .nav-container {
+        .top-header-content {
             max-width: 1200px;
             margin: 0 auto;
             display: flex;
@@ -52,74 +45,132 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             padding: 0 30px;
         }
 
-        .logo {
+        .logo-section {
             display: flex;
             align-items: center;
-            font-family: 'Amiri', serif;
-            font-size: 28px;
-            font-weight: 700;
-            color: #fff;
-            text-decoration: none;
-            transition: transform 0.3s ease;
         }
 
-        .logo:hover {
-            transform: scale(1.05);
-        }
-
-        .logo img {
-            height: 45px;
+        .logo-section img {
+            height: 50px;
             width: auto;
-            margin-right: 12px;
-            filter: brightness(1.1);
+            margin-right: 15px;
         }
 
-        .logo span {
-            color: #D4AF37;
-            margin-left: 5px;
+        .company-info h1 {
+            font-family: 'Amiri', serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: #006400;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .company-info p {
+            font-size: 12px;
+            color: #666;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .header-badges {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .badge {
+            display: flex;
+            align-items: center;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .badge img {
+            height: 25px;
+            margin-right: 5px;
+        }
+
+        .years-badge {
+            background: #ff4444;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .support-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .account-btn {
+            background: #ff9800;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .account-btn:hover {
+            background: #f57c00;
+            transform: translateY(-1px);
+        }
+
+        /* Navigation Styles */
+        .nav {
+            position: fixed;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            background: #006400;
+            padding: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            padding: 0 30px;
         }
 
         .nav-links {
             display: flex;
             list-style: none;
             align-items: center;
+            margin: 0;
+            padding: 0;
         }
 
         .nav-links li {
-            margin: 0 20px;
+            margin: 0;
         }
 
         .nav-links a {
             color: #fff;
             text-decoration: none;
             font-weight: 500;
-            font-size: 15px;
-            padding: 8px 16px;
-            border-radius: 25px;
+            font-size: 14px;
+            padding: 15px 20px;
+            display: block;
             transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
+            border-bottom: 3px solid transparent;
         }
 
-        .nav-links a::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
-            transition: left 0.5s ease;
-        }
-
-        .nav-links a:hover::before {
-            left: 100%;
-        }
-
-        .nav-links a:hover {
-            color: #D4AF37;
-            background: rgba(212, 175, 55, 0.1);
-            transform: translateY(-2px);
+        .nav-links a:hover,
+        .nav-links a.active {
+            background: #004d00;
+            border-bottom-color: #D4AF37;
         }
 
         .mobile-menu {
@@ -136,6 +187,12 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             background: rgba(212, 175, 55, 0.2);
         }
 
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: block;
+            }
+        }
+
         /* Header Content Styles */
         .header {
             background: linear-gradient(135deg, rgba(0, 100, 0, 0.9), rgba(0, 77, 0, 0.9)), 
@@ -144,7 +201,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             background-position: center;
             background-attachment: fixed;
             color: white;
-            padding: 120px 0 80px;
+            padding: 180px 0 80px;
             text-align: center;
             position: relative;
             overflow: hidden;
@@ -211,6 +268,18 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
 
         /* Responsive Design */
         @media (max-width: 768px) {
+            .top-header-content {
+                flex-direction: column;
+                gap: 10px;
+                padding: 0 20px;
+            }
+
+            .header-badges {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 10px;
+            }
+
             .nav-container {
                 padding: 0 20px;
             }
@@ -223,16 +292,12 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
                 display: block;
             }
 
-            .logo {
-                font-size: 24px;
-            }
-
-            .logo img {
-                height: 35px;
+            .nav {
+                top: 120px;
             }
 
             .header {
-                padding: 100px 0 60px;
+                padding: 200px 0 60px;
                 background-attachment: scroll;
             }
 
@@ -242,21 +307,24 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
         }
 
         @media (max-width: 480px) {
+            .top-header-content {
+                padding: 0 15px;
+            }
+
             .nav-container {
                 padding: 0 15px;
             }
 
-            .logo {
-                font-size: 20px;
-            }
-
-            .logo img {
-                height: 30px;
-                margin-right: 8px;
-            }
-
             .header-content {
                 padding: 0 15px;
+            }
+
+            .company-info h1 {
+                font-size: 18px;
+            }
+
+            .logo-section img {
+                height: 40px;
             }
         }
 
@@ -350,21 +418,44 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             <div class="loading-subtext">Preparing your sacred journey...</div>
         </div>
     </div>
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="top-header-content">
+            <div class="logo-section">
+                <img src="attached_assets/logo-removebg-preview_1756530947710.png" alt="HMH Hajj Logo">
+                <div class="company-info">
+                    <h1>HMH Hajj & Umrah Services</h1>
+                    <p>Your trusted Sri Lankan partner for sacred journeys</p>
+                </div>
+            </div>
+            <div class="header-badges">
+                <div class="badge">
+                    <img src="https://reema.lk/wp-content/uploads/2025/04/hajj_ministry.png" alt="Hajj Ministry">
+                </div>
+                <div class="badge">
+                    <img src="https://reema.lk/wp-content/uploads/2025/04/civil-avia.png" alt="Civil Aviation">
+                </div>
+                <div class="years-badge">37 YEARS OF Excellence Services</div>
+                <div class="support-info">
+                    <span>24/7 Support number</span>
+                    <span>+94761800002</span>
+                </div>
+                <a href="#" class="account-btn">My Account</a>
+            </div>
+        </div>
+    </div>
+
     <!-- Navigation -->
     <nav class="nav" id="navbar">
         <div class="nav-container">
-            <a href="index.php" class="logo">
-                <img src="attached_assets/logo-removebg-preview_1756530947710.png" alt="HMH Hajj Logo">
-                HMH<span>Hajj Services</span>
-            </a>
             <ul class="nav-links">
-                <li><a href="index.php">Home</a></li>
+                <li><a href="index.php" class="<?php echo basename($_SERVER['PHP_SELF']) == 'index.php' ? 'active' : ''; ?>">Home</a></li>
+                <li><a href="umrah-packages.php">Umrah</a></li>
+                <li><a href="hajj-packages.php">Hajj 2026 Booking</a></li>
+                <li><a href="services.php">Hajj 2023 Recap</a></li>
+                <li><a href="resources.php">News & Media</a></li>
+                <li><a href="testimonials.php">Hafsa Air- Ticketing</a></li>
                 <li><a href="about.php">About Us</a></li>
-                <li><a href="hajj-packages.php">Hajj Packages</a></li>
-                <li><a href="umrah-packages.php">Umrah Packages</a></li>
-                <li><a href="services.php">Services</a></li>
-                <li><a href="resources.php">Resources</a></li>
-                <li><a href="testimonials.php">Testimonials</a></li>
                 <li><a href="contact.php">Contact</a></li>
             </ul>
             <div class="mobile-menu">
