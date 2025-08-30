@@ -2,3 +2,15 @@ modules = ["typescript-language-server"]
 
 [nix]
 channel = "stable-25_05"
+
+[workflows]
+runButton = "PHP Server"
+
+[[workflows.workflow]]
+name = "PHP Server"
+author = 43869323
+mode = "sequential"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "php -S 0.0.0.0:5000"
