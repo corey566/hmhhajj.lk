@@ -76,7 +76,7 @@
             transform: translateX(0);
         }
 
-        /* Custom Navbar style */
+        /* CustomNavbar style */
         #navbar.scrolled {
             background-color: rgba(15, 74, 35, 0.9); /* Darker green with opacity */
             box-shadow: 0 2px 10px rgba(0,0,0,0.2);
@@ -114,6 +114,107 @@
             }
         }
 
+        /* Footer Styles */
+        .footer {
+            background: linear-gradient(135deg, #006400, #004d00);
+            color: white;
+            padding: 60px 0 20px;
+            margin-top: 80px;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        .footer-section {
+            margin-bottom: 40px;
+        }
+        .footer-section h3 {
+            font-family: 'Amiri', serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: #D4AF37;
+            margin-bottom: 20px;
+        }
+        .footer-section p, .footer-section li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .footer-section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .footer-section a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .footer-section a:hover {
+            color: #D4AF37;
+        }
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .footer-logo img {
+            height: 50px;
+            margin-right: 15px;
+        }
+        .footer-logo span {
+            font-family: 'Amiri', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: #D4AF37;
+        }
+        .partner-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+            padding: 20px 0;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .partner-logos img {
+            height: 40px;
+            filter: brightness(0) invert(1);
+            opacity: 0.7;
+            transition: opacity 0.3s ease;
+        }
+        .partner-logos img:hover {
+            opacity: 1;
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        .contact-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .contact-info i {
+            color: #D4AF37;
+            margin-right: 10px;
+            width: 20px;
+        }
+        @media (max-width: 768px) {
+            .footer-content {
+                padding: 0 20px;
+            }
+            .partner-logos {
+                gap: 20px;
+            }
+            .partner-logos img {
+                height: 35px;
+            }
+        }
     </style>
 </head>
 <body class="font-amiri">
@@ -226,109 +327,84 @@
         </div>
     </section>
 
-    <footer class="bg-green-900 text-white py-16">
-        <div class="container mx-auto px-4">
+    <footer class="footer">
+        <div class="footer-content">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div>
-                    <h3 class="text-2xl font-amiri font-bold mb-6 text-yellow-400">About HMH Hajj Services</h3>
-                    <p class="text-white text-opacity-80 mb-4">HMH Hajj & Umrah Services has been serving the Sri Lankan Muslim community for over 25 years, providing exceptional pilgrimage services with complete peace of mind.</p>
-                    <div class="flex space-x-4 mt-6">
-                        <a href="#" class="w-10 h-10 rounded-full bg-white bg-opacity-20 flex items-center justify-center hover:bg-yellow-400 hover:text-green-900 transition">
-                            <i class="fab fa-facebook-f"></i>
-                        </a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-white bg-opacity-20 flex items-center justify-center hover:bg-yellow-400 hover:text-green-900 transition">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-white bg-opacity-20 flex items-center justify-center hover:bg-yellow-400 hover:text-green-900 transition">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                        <a href="#" class="w-10 h-10 rounded-full bg-white bg-opacity-20 flex items-center justify-center hover:bg-yellow-400 hover:text-green-900 transition">
-                            <i class="fab fa-whatsapp"></i>
-                        </a>
+                <!-- Company Info -->
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="attached_assets/logo-removebg-preview_1756530947710.png" alt="HMH Hajj Logo">
+                        <span>HMH</span>
                     </div>
+                    <p>Your trusted Sri Lankan partner for sacred journeys to Makkah and Madinah since 1995. We specialize in providing comprehensive Hajj and Umrah services for Sri Lankan pilgrims.</p>
                 </div>
 
-                <div>
-                    <h3 class="text-xl font-bold mb-6 text-yellow-400">Quick Links</h3>
-                    <ul class="space-y-3">
-                        <li><a href="index.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Home</a></li>
-                        <li><a href="about.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">About Us</a></li>
-                        <li><a href="hajj-packages.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Hajj Packages</a></li>
-                        <li><a href="umrah-packages.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Umrah Packages</a></li>
-                        <li><a href="services.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Services</a></li>
-                        <li><a href="resources.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Resources</a></li>
-                        <li><a href="testimonials.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Testimonials</a></li>
-                        <li><a href="contact.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Contact Us</a></li>
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.php">Home</a></li>
+                        <li><a href="about.php">About Us</a></li>
+                        <li><a href="hajj-packages.php">Hajj Packages</a></li>
+                        <li><a href="umrah-packages.php">Umrah Packages</a></li>
+                        <li><a href="services.php">Services</a></li>
+                        <li><a href="testimonials.php">Testimonials</a></li>
+                        <li><a href="contact.php">Contact</a></li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="text-xl font-bold mb-6 text-yellow-400">Our Services</h3>
-                    <ul class="space-y-3">
-                        <li><a href="hajj-packages.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Hajj Packages from Colombo</a></li>
-                        <li><a href="umrah-packages.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Umrah Packages from Sri Lanka</a></li>
-                        <li><a href="services.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Luxury Accommodations</a></li>
-                        <li><a href="services.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Airport Transfers</a></li>
-                        <li><a href="services.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Expert Guidance</a></li>
-                        <li><a href="services.php" class="text-white text-opacity-80 hover:text-yellow-400 transition">Visa Processing</a></li>
+                <!-- Services -->
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#">Hajj Packages</a></li>
+                        <li><a href="#">Umrah Packages</a></li>
+                        <li><a href="#">Visa Processing</a></li>
+                        <li><a href="#">Travel Insurance</a></li>
+                        <li><a href="#">Hotel Booking</a></li>
+                        <li><a href="#">Transportation</a></li>
+                        <li><a href="#">Guided Tours</a></li>
                     </ul>
                 </div>
 
-                <div>
-                    <h3 class="text-xl font-bold mb-6 text-yellow-400">Contact Us</h3>
-                    <div class="space-y-3">
-                        <div class="flex items-center">
-                            <i class="fas fa-map-marker-alt text-yellow-400 mr-3"></i>
-                            <span class="text-white text-opacity-80">No. 125, Galle Road, Colombo 03, Sri Lanka</span>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-phone-alt text-yellow-400 mr-3"></i>
-                            <span class="text-white text-opacity-80">+94 11 234 5678</span>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-phone-alt text-yellow-400 mr-3"></i>
-                            <span class="text-white text-opacity-80">+94 77 123 4567</span>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-envelope text-yellow-400 mr-3"></i>
-                            <span class="text-white text-opacity-80">info@lankahajj.lk</span>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-globe text-yellow-400 mr-3"></i>
-                            <span class="text-white text-opacity-80">www.lankahajj.lk</span>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-clock text-yellow-400 mr-3"></i>
-                            <span class="text-white text-opacity-80">Mon - Sat: 8:00 AM - 6:00 PM</span>
-                        </div>
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Galle Road, Colombo 03, Sri Lanka</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <span>+94 11 234 5678</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-whatsapp"></i>
+                        <span>+94 77 123 4567</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@hmhhajjservices.lk</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM-6PM, Sat: 9AM-2PM</span>
                     </div>
                 </div>
             </div>
 
-            <!-- Partners Section -->
-            <div class="border-t border-white border-opacity-20 mt-12 pt-8">
-                <h3 class="text-xl font-bold mb-6 text-yellow-400 text-center">Our Partners & Certifications</h3>
-                <div class="flex justify-center items-center space-x-8 mb-8 flex-wrap">
-                    <div class="partner-logo">
-                        <img src="https://reema.lk/wp-content/uploads/2025/04/iata.png" alt="IATA Certified" class="h-12 opacity-80 hover:opacity-100 transition">
-                    </div>
-                    <div class="partner-logo">
-                        <img src="https://reema.lk/wp-content/uploads/2025/04/muslim.jpg" alt="Muslim Council" class="h-12 opacity-80 hover:opacity-100 transition">
-                    </div>
-                    <div class="partner-logo">
-                        <img src="https://reema.lk/wp-content/uploads/2025/04/hajj_ministry.png" alt="Hajj Ministry" class="h-12 opacity-80 hover:opacity-100 transition">
-                    </div>
-                    <div class="partner-logo">
-                        <img src="https://reema.lk/wp-content/uploads/2025/04/civil-avia.png" alt="Civil Aviation" class="h-12 opacity-80 hover:opacity-100 transition">
-                    </div>
-                    <div class="partner-logo">
-                        <img src="https://reema.lk/wp-content/uploads/2025/04/TV-news-2.png" alt="Media Partner" class="h-12 opacity-80 hover:opacity-100 transition">
-                    </div>
-                </div>
+            <!-- Partner Logos -->
+            <div class="partner-logos">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/iata.png" alt="IATA Certified">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/muslim.jpg" alt="Muslim Council Sri Lanka">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/hajj_ministry.png" alt="Hajj Ministry">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/civil-avia.png" alt="Civil Aviation Authority">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/TV-news-2.png" alt="Media Partner">
             </div>
 
-            <div class="border-t border-white border-opacity-20 pt-8 text-center">
-                <p class="text-white text-opacity-60">© 2024 HMH Hajj & Umrah Services. All rights reserved. | Licensed by Tourism Development Authority of Sri Lanka</p>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HMH Hajj & Umrah Services. All rights reserved. Licensed by Tourism Development Authority of Sri Lanka.</p>
+                <p>Serving Sri Lankan pilgrims with trust and dedication since 1995.</p>
             </div>
         </div>
     </footer>
@@ -375,6 +451,46 @@
                     });
                 }
             });
+        });
+    </script>
+    <script>
+        // Scroll animations
+        function animateOnScroll() {
+            const animatedElements = document.querySelectorAll('.animated-card, .scroll-fade-in, .scroll-slide-left, .scroll-slide-right');
+
+            animatedElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        // Counter animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+
+            counters.forEach(counter => {
+                const target = parseInt(counter.innerText.replace(/[^\d]/g, ''));
+                const count = +counter.innerText;
+                const increment = target / 200;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(() => animateCounters(), 1);
+                } else {
+                    counter.innerText = target;
+                }
+            });
+        }
+
+        // Initialize animations
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', () => {
+            animateOnScroll();
+            setTimeout(animateCounters, 1000);
         });
     </script>
 </body>

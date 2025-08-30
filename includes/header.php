@@ -437,5 +437,4 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
         });
     </script>
 
-</body>
-</html>
+    <!-- Main content starts here -->
