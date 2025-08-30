@@ -1,4 +1,3 @@
-
 <?php
 $site_name = "HMH Hajj & Umrah Services";
 $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
@@ -24,7 +23,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             color: #333;
             background-color: #f8f8f8;
         }
-        
+
         /* Navigation Styles */
         .nav {
             position: fixed;
@@ -38,12 +37,12 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
             transition: all 0.3s ease;
         }
-        
+
         .nav.scrolled {
             background: rgba(0, 100, 0, 0.98);
             box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
         }
-        
+
         .nav-container {
             max-width: 1200px;
             margin: 0 auto;
@@ -52,7 +51,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             align-items: center;
             padding: 0 30px;
         }
-        
+
         .logo {
             display: flex;
             align-items: center;
@@ -63,33 +62,33 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             text-decoration: none;
             transition: transform 0.3s ease;
         }
-        
+
         .logo:hover {
             transform: scale(1.05);
         }
-        
+
         .logo img {
             height: 45px;
             width: auto;
             margin-right: 12px;
             filter: brightness(1.1);
         }
-        
+
         .logo span {
             color: #D4AF37;
             margin-left: 5px;
         }
-        
+
         .nav-links {
             display: flex;
             list-style: none;
             align-items: center;
         }
-        
+
         .nav-links li {
             margin: 0 20px;
         }
-        
+
         .nav-links a {
             color: #fff;
             text-decoration: none;
@@ -101,7 +100,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             position: relative;
             overflow: hidden;
         }
-        
+
         .nav-links a::before {
             content: '';
             position: absolute;
@@ -112,17 +111,17 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
             transition: left 0.5s ease;
         }
-        
+
         .nav-links a:hover::before {
             left: 100%;
         }
-        
+
         .nav-links a:hover {
             color: #D4AF37;
             background: rgba(212, 175, 55, 0.1);
             transform: translateY(-2px);
         }
-        
+
         .mobile-menu {
             display: none;
             color: #fff;
@@ -132,11 +131,11 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             border-radius: 5px;
             transition: all 0.3s ease;
         }
-        
+
         .mobile-menu:hover {
             background: rgba(212, 175, 55, 0.2);
         }
-        
+
         /* Header Content Styles */
         .header {
             background: linear-gradient(135deg, rgba(0, 100, 0, 0.9), rgba(0, 77, 0, 0.9)), 
@@ -154,7 +153,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             align-items: center;
             justify-content: center;
         }
-        
+
         .header::before {
             content: '';
             position: absolute;
@@ -165,7 +164,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             background: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
             pointer-events: none;
         }
-        
+
         .header-content {
             position: relative;
             z-index: 2;
@@ -173,7 +172,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             margin: 0 auto;
             padding: 0 30px;
         }
-        
+
         .header-content h1 {
             font-family: 'Amiri', serif;
             font-size: clamp(2.5rem, 5vw, 4rem);
@@ -184,7 +183,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             line-height: 1.2;
             animation: fadeInUp 1s ease-out;
         }
-        
+
         .tagline {
             font-size: clamp(1.1rem, 2.5vw, 1.5rem);
             color: #D4AF37;
@@ -197,7 +196,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             line-height: 1.4;
             animation: fadeInUp 1s ease-out 0.3s both;
         }
-        
+
         /* Animations */
         @keyframes fadeInUp {
             from {
@@ -209,58 +208,58 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
                 transform: translateY(0);
             }
         }
-        
+
         /* Responsive Design */
         @media (max-width: 768px) {
             .nav-container {
                 padding: 0 20px;
             }
-            
+
             .nav-links {
                 display: none;
             }
-            
+
             .mobile-menu {
                 display: block;
             }
-            
+
             .logo {
                 font-size: 24px;
             }
-            
+
             .logo img {
                 height: 35px;
             }
-            
+
             .header {
                 padding: 100px 0 60px;
                 background-attachment: scroll;
             }
-            
+
             .header-content {
                 padding: 0 20px;
             }
         }
-        
+
         @media (max-width: 480px) {
             .nav-container {
                 padding: 0 15px;
             }
-            
+
             .logo {
                 font-size: 20px;
             }
-            
+
             .logo img {
                 height: 30px;
                 margin-right: 8px;
             }
-            
+
             .header-content {
                 padding: 0 15px;
             }
         }
-        
+
         /* Scroll indicator */
         .scroll-indicator {
             position: absolute;
@@ -270,7 +269,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             color: #D4AF37;
             animation: bounce 2s infinite;
         }
-        
+
         @keyframes bounce {
             0%, 20%, 50%, 80%, 100% {
                 transform: translateX(-50%) translateY(0);
@@ -282,6 +281,57 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
                 transform: translateX(-50%) translateY(-5px);
             }
         }
+
+        /* Mobile Navigation Styles */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 70%;
+            height: 100vh;
+            background: rgba(0, 77, 0, 0.98);
+            backdrop-filter: blur(15px);
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            z-index: 999;
+            transition: right 0.5s ease;
+            box-shadow: -2px 0 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .mobile-nav.active {
+            right: 0;
+        }
+
+        .mobile-nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 18px;
+            margin: 15px 0;
+            padding: 10px 20px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-nav a:hover {
+            background: rgba(212, 175, 55, 0.2);
+            color: #D4AF37;
+            transform: translateY(-2px);
+        }
+
+        /* Specific styles for "Book Now" button in mobile nav */
+        .mobile-nav a[style*="background: linear-gradient(45deg, #fbbf24, #f59e0b)"] {
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        .mobile-nav a[style*="background: linear-gradient(45deg, #fbbf24, #f59e0b)"]:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+
     </style>
 </head>
 <body>
@@ -322,7 +372,7 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             </div>
         </div>
     </nav>
-    
+
     <!-- Header Content -->
     <div class="header">
         <div class="header-content">
@@ -333,3 +383,59 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
             <i class="fas fa-chevron-down"></i>
         </div>
     </div>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="index.php">Home</a>
+        <a href="about.php">About</a>
+        <a href="hajj-packages.php">Hajj Packages</a>
+        <a href="umrah-packages.php">Umrah Packages</a>
+        <a href="services.php">Services</a>
+        <a href="testimonials.php">Reviews</a>
+        <a href="resources.php">Resources</a>
+        <a href="contact.php" style="background: linear-gradient(45deg, #fbbf24, #f59e0b); color: #1e40af; border-radius: 8px; margin-top: 10px;">Book Now</a>
+    </div>
+
+    <script>
+        // Navigation scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            const mobileNav = document.getElementById('mobileNav');
+            mobileNav.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(e) {
+            const mobileNav = document.getElementById('mobileNav');
+            const mobileMenu = document.querySelector('.mobile-menu');
+
+            if (!mobileNav.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileNav.classList.remove('active');
+            }
+        });
+
+        // Hide loading overlay after page loads
+        window.addEventListener('load', function() {
+            const loadingOverlay = document.getElementById('loadingOverlay');
+            if (loadingOverlay) {
+                setTimeout(() => {
+                    loadingOverlay.style.opacity = '0';
+                    setTimeout(() => {
+                        loadingOverlay.style.display = 'none';
+                    }, 500);
+                }, 800);
+            }
+        });
+    </script>
+
+</body>
+</html>
