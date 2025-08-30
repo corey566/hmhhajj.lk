@@ -452,9 +452,6 @@ $site_tagline = "Your trusted Sri Lankan partner for sacred journeys";
                 <li><a href="index.php" class="<?php echo basename($_SERVER['PHP_SELF']) == 'index.php' ? 'active' : ''; ?>">Home</a></li>
                 <li><a href="umrah-packages.php">Umrah</a></li>
                 <li><a href="hajj-packages.php">Hajj 2026 Booking</a></li>
-                <li><a href="services.php">Hajj 2023 Recap</a></li>
-                <li><a href="resources.php">News & Media</a></li>
-                <li><a href="testimonials.php">Hafsa Air- Ticketing</a></li>
                 <li><a href="about.php">About Us</a></li>
                 <li><a href="contact.php">Contact</a></li>
             </ul>
