@@ -2,6 +2,7 @@ modules = ["typescript-language-server"]
 
 [nix]
 channel = "stable-25_05"
+packages = ["php82"]
 
 [workflows]
 runButton = "PHP Server"
@@ -14,3 +15,7 @@ mode = "sequential"
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "php -S 0.0.0.0:5000"
+
+[[ports]]
+localPort = 5000
+externalPort = 80
