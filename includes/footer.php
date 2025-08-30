@@ -86,7 +86,29 @@
                 </div>
             </div>
             
-            <div class="border-t border-white border-opacity-20 mt-12 pt-8 text-center">
+            <!-- Partners Section -->
+            <div class="border-t border-white border-opacity-20 mt-12 pt-8">
+                <h3 class="text-xl font-bold mb-6 text-yellow-400 text-center">Our Partners & Certifications</h3>
+                <div class="flex justify-center items-center space-x-8 mb-8 flex-wrap">
+                    <div class="partner-logo">
+                        <img src="https://reema.lk/wp-content/uploads/2025/04/iata.png" alt="IATA Certified" class="h-12 opacity-80 hover:opacity-100 transition">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://reema.lk/wp-content/uploads/2025/04/muslim.jpg" alt="Muslim Council" class="h-12 opacity-80 hover:opacity-100 transition">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://reema.lk/wp-content/uploads/2025/04/hajj_ministry.png" alt="Hajj Ministry" class="h-12 opacity-80 hover:opacity-100 transition">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://reema.lk/wp-content/uploads/2025/04/civil-avia.png" alt="Civil Aviation" class="h-12 opacity-80 hover:opacity-100 transition">
+                    </div>
+                    <div class="partner-logo">
+                        <img src="https://reema.lk/wp-content/uploads/2025/04/TV-news-2.png" alt="Media Partner" class="h-12 opacity-80 hover:opacity-100 transition">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white border-opacity-20 pt-8 text-center">
                 <p class="text-white text-opacity-60">© 2024 HMH Hajj & Umrah Services. All rights reserved. | Licensed by Tourism Development Authority of Sri Lanka</p>
             </div>
         </div>

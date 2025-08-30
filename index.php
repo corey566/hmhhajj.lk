@@ -313,6 +313,39 @@ include 'includes/header.php';
     </div>
 </section>
 
+<!-- Partners & Certifications Section -->
+<section class="py-16 bg-green-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-amiri font-bold text-green-800 mb-4">Our Partners & Certifications</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Trusted and certified by leading organizations in Sri Lanka and internationally</p>
+        </div>
+        
+        <div class="flex justify-center items-center space-x-12 flex-wrap">
+            <div class="partner-logo-container animated-card scroll-fade-in">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/iata.png" alt="IATA Certified" class="h-16 opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">IATA Certified</p>
+            </div>
+            <div class="partner-logo-container animated-card scroll-fade-in" style="animation-delay: 0.1s;">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/muslim.jpg" alt="Muslim Council Sri Lanka" class="h-16 opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">Muslim Council</p>
+            </div>
+            <div class="partner-logo-container animated-card scroll-fade-in" style="animation-delay: 0.2s;">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/hajj_ministry.png" alt="Hajj Ministry" class="h-16 opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">Hajj Ministry</p>
+            </div>
+            <div class="partner-logo-container animated-card scroll-fade-in" style="animation-delay: 0.3s;">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/civil-avia.png" alt="Civil Aviation Authority" class="h-16 opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">Civil Aviation</p>
+            </div>
+            <div class="partner-logo-container animated-card scroll-fade-in" style="animation-delay: 0.4s;">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/TV-news-2.png" alt="Media Partner" class="h-16 opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">Media Partner</p>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- Testimonials Section -->
 <section class="py-16 bg-white">
     <div class="container mx-auto px-4">

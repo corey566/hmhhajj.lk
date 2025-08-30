@@ -157,6 +157,33 @@
     transition: width 0.3s ease;
 }
 
+/* Partner Logo Animations */
+.partner-logo-container {
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    background: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin: 10px;
+}
+
+.partner-logo-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.partner-logo {
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+.partner-logo:hover {
+    transform: scale(1.1);
+}
+
 .nav-links a:hover::after {
     width: 100%;
 }

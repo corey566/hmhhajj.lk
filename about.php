@@ -177,6 +177,25 @@ include 'includes/header.php';
             background-position: 500px 0; /* Adjust based on your cityscape image width */
         }
     }
+
+    /* Partner Logos Styles */
+    .partner-logo-container {
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .partner-logo-container:hover {
+        transform: translateY(-5px);
+    }
+    .partner-logo-container img {
+        max-height: 64px; /* Ensure logos fit well */
+        filter: grayscale(100%);
+        opacity: 0.7;
+        transition: all 0.3s ease;
+    }
+    .partner-logo-container:hover img {
+        filter: grayscale(0%);
+        opacity: 1;
+    }
 </style>
 
 <!-- Loading Animation Container -->
@@ -209,6 +228,40 @@ include 'includes/header.php';
     </div>
 </section>
 
+<!-- Partners & Certifications Section -->
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-amiri font-bold text-green-800 mb-4">Trusted & Certified</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">Our partnerships and certifications ensure you receive the highest quality service for your sacred journey</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-8 items-center">
+            <div class="partner-logo-container animated-card scroll-fade-in">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/iata.png" alt="IATA Certified" class="h-16 mx-auto opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">IATA Certified Agency</p>
+            </div>
+            <div class="partner-logo-container animated-card scroll-fade-in" style="animation-delay: 0.1s;">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/muslim.jpg" alt="Muslim Council Sri Lanka" class="h-16 mx-auto opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">Muslim Council Partner</p>
+            </div>
+            <div class="partner-logo-container animated-card scroll-fade-in" style="animation-delay: 0.2s;">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/hajj_ministry.png" alt="Hajj Ministry" class="h-16 mx-auto opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">Hajj Ministry Approved</p>
+            </div>
+            <div class="partner-logo-container animated-card scroll-fade-in" style="animation-delay: 0.3s;">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/civil-avia.png" alt="Civil Aviation Authority" class="h-16 mx-auto opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">Civil Aviation Licensed</p>
+            </div>
+            <div class="partner-logo-container animated-card scroll-fade-in" style="animation-delay: 0.4s;">
+                <img src="https://reema.lk/wp-content/uploads/2025/04/TV-news-2.png" alt="Media Partner" class="h-16 mx-auto opacity-70 hover:opacity-100 transition filter grayscale hover:grayscale-0">
+                <p class="text-sm text-gray-600 mt-2 text-center">Media Recognition</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Our Achievements Section -->
 <section class="py-16 bg-gray-100">
     <div class="container mx-auto px-4">
         <h2 class="text-4xl font-amiri font-bold text-green-800 mb-12 text-center">Our Achievements</h2>
